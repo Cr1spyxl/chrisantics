@@ -1,22 +1,22 @@
 ﻿# ChrisAntics
 
-A small CodeIgniter/PHP antkeeping journal with static colony profiles, a field guide, and a photo gallery. Public pages use local files and do not require a database, account, or login.
+**A small window into the fascinating world of ants.**
 
-## Local XAMPP
+ChrisAntics is my personal antkeeping journal: a place to share my colonies, the moments I capture, and the things I learn while caring for these tiny, busy worlds.
 
-1. Copy `.env.example` to `.env` (or use the existing local `.env`).
-2. Set `app.baseURL` to the local address that serves `public/`.
-3. Open that address in a browser. No database setup or migrations are needed.
+## Explore
 
-## Deploy to Vercel
+- **My ants** — meet my *Carebara diversa*, *Solenopsis geminata*, and *Odontomachus infandus* colonies.
+- **Camera roll** — browse photos of queens, workers, brood, feeding, and everyday colony life.
+- **Beginner's field guide** — learn about safe setups, nuptial flights, test-tube founding, and the different needs of claustral and semi-claustral queens.
+- **My story** — find out how a trap-jaw queen sparked my interest in antkeeping.
 
-This project uses Vercel's Container runtime with the root `Dockerfile`. The image listens on Vercel's `PORT`, serves the CodeIgniter `public/` directory, and uses file-based sessions. No SQL service or database environment variables are needed.
+## A note about care
 
-In Vercel Project Settings, set:
+Ants have different needs depending on their species and where they come from. The guide shares what I have learned as a hobbyist; use species-specific information and follow local rules when keeping or collecting ants.
 
-- `CI_ENVIRONMENT` = `production`
-- `APP_BASE_URL` = your production HTTPS origin, including a trailing slash (for example `https://your-project.vercel.app/`)
+All colony photos and notes are shared to celebrate the hobby and the small details that make each colony unique.
 
-Keep `.env` out of Git and do not add secrets to the repository. Vercel builds and deploys from the connected GitHub repository after each push.
+---
 
-The photo files are stored in `public/images` and are part of the deploy. This is a read-only personal site; it has no image-upload dashboard or persistent user data.
+© ChrisAntics. Made with care for the tiny worlds I keep.
