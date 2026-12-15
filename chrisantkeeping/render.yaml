@@ -1,0 +1,74 @@
+services:
+  - type: web
+    name: chrisantics
+    runtime: docker
+    plan: starter
+    region: singapore
+    rootDir: .
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    disk:
+      name: chrisantics-media
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CI_ENVIRONMENT
+        value: production
+      - key: APP_BASE_URL
+        value: https://chrisantics.onrender.com/
+      - key: DB_DRIVER
+        value: Postgre
+      - key: DB_HOST
+        fromDatabase:
+          name: chrisantics-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: chrisantics-db
+          property: port
+      - key: DB_DATABASE
+        fromDatabase:
+          name: chrisantics-db
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: chrisantics-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: chrisantics-db
+          property: password
+      - key: MEDIA_STORAGE_PATH
+        value: /var/data/media
+      - key: MEDIA_CDN_ORIGIN
+        sync: false
+      - key: APP_ENCRYPTION_KEY
+        generateValue: true
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PROTOCOL
+        value: smtp
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_CRYPTO
+        value: tls
+      - key: SMTP_FROM_EMAIL
+        sync: false
+      - key: SMTP_FROM_NAME
+        value: ChrisAntics
+      - key: TRUSTED_PROXIES
+        sync: false
+      - key: TRUSTED_PROXY_HEADER
+        value: CF-Connecting-IP
+databases:
+  - name: chrisantics-db
+    databaseName: chrisantics
+    user: chrisantics
+    plan: basic-256mb
+    region: singapore
+    postgresMajorVersion: "16"
