@@ -1,3 +1,0 @@
-<?= $this->extend('layout') ?><?= $this->section('content') ?>
-<section class="auth-card"><p class="eyebrow">Private owner area</p><h1>Welcome back.</h1><p>Sign in to tend your site.</p><?php if ($error): ?><p class="notice"><?= esc($error) ?></p><?php endif; ?><form method="post" action="<?= site_url('login') ?>"><?= csrf_field() ?><label>Email<input type="email" name="email" maxlength="254" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><button class="button" type="submit">Sign in <span>↗</span></button></form><a class="text-link" href="<?= site_url('forgot-password') ?>">Forgot your password?</a></section>
-<?= $this->endSection() ?>

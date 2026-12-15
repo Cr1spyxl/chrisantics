@@ -1,3 +1,0 @@
-<?= $this->extend('layout') ?><?= $this->section('content') ?>
-<section class="auth-card"><p class="eyebrow">Account recovery</p><h1>Choose a new password.</h1><?php if ($error): ?><p class="notice"><?= esc($error) ?></p><?php endif; ?><form method="post" action="<?= site_url('reset-password') ?>"><?= csrf_field() ?><input type="hidden" name="token" id="reset-token"><label>New password<input type="password" name="password" minlength="14" autocomplete="new-password" required></label><p class="hint">Use at least 14 characters.</p><button class="button">Update password</button></form></section>
-<?= $this->endSection() ?>

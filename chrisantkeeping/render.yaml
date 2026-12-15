@@ -1,4 +1,4 @@
-services:
+﻿services:
   - type: web
     name: chrisantics
     runtime: docker
@@ -17,28 +17,6 @@ services:
         value: production
       - key: APP_BASE_URL
         value: https://chrisantics.onrender.com/
-      - key: DB_DRIVER
-        value: Postgre
-      - key: DB_HOST
-        fromDatabase:
-          name: chrisantics-db
-          property: host
-      - key: DB_PORT
-        fromDatabase:
-          name: chrisantics-db
-          property: port
-      - key: DB_DATABASE
-        fromDatabase:
-          name: chrisantics-db
-          property: database
-      - key: DB_USERNAME
-        fromDatabase:
-          name: chrisantics-db
-          property: user
-      - key: DB_PASSWORD
-        fromDatabase:
-          name: chrisantics-db
-          property: password
       - key: MEDIA_STORAGE_PATH
         value: /var/data/media
       - key: MEDIA_CDN_ORIGIN
@@ -65,10 +43,3 @@ services:
         sync: false
       - key: TRUSTED_PROXY_HEADER
         value: CF-Connecting-IP
-databases:
-  - name: chrisantics-db
-    databaseName: chrisantics
-    user: chrisantics
-    plan: basic-256mb
-    region: singapore
-    postgresMajorVersion: "16"
