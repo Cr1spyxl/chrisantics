@@ -1,10 +1,51 @@
-<?= $this->extend('layout') ?><?= $this->section('content') ?>
-<section class="page-head"><p class="eyebrow">The colonies in my photos</p><h1>Different ants, different stories.</h1><p class="lead">A name is a starting point for observation, not a complete care guide. Confirm identification before making husbandry decisions.</p></section>
+<?= $this->extend('layout') ?>
+<?= $this->section('content') ?>
+
+<section class="page-head">
+    <p class="eyebrow">My antkeeping journal</p>
+    <h1>Meet my colonies.</h1>
+    <p class="lead">These are the ants that sparked my curiosity. I’m adding photos and notes as I learn more about each colony.</p>
+</section>
+
 <div class="species-list">
-<article><span class="species-index">01</span><div><h2><i>Solenopsis geminata</i></h2><p>The tropical fire ant is polymorphic: colonies can include small workers and larger-headed majors. Workers recruit nestmates to food, and majors may help process tougher food. Treat the name as a photo label, not a definitive identification.</p></div><img loading="lazy" src="<?= base_url('images/solenopsis.png') ?>" alt="Solenopsis colony setup"></article>
-<article><span class="species-index">02</span><div><h2><i>Odontomachus infandus</i></h2><p>A trap-jaw ant. Members of this genus use powerful spring-loaded mandibles to capture prey and can react quickly. A secure enclosure and calm observation are especially useful.</p></div><img loading="lazy" src="<?= base_url('images/odontomachus.png') ?>" alt="Odontomachus infandus colony"></article>
-<article><span class="species-index">03</span><div><h2><i>Carebara diversa</i></h2><p>This species has pronounced worker-size variation, from tiny minors to much larger majors. Different sizes can support different tasks, though roles are flexible and depend on colony needs.</p><p>Carebara diversa can grow into a large, active colony, so plan for secure barriers, adequate space, and species-specific care before expansion.</p></div><img loading="lazy" src="<?= base_url('images/careb.PNG') ?>" alt="Carebara diversa colony"></article>
+    <article>
+        <span class="species-index">01</span>
+        <div>
+            <h2><i>Solenopsis geminata</i></h2>
+            <p>I keep two colonies from a seller in the Philippines. This species has small workers and larger, broad-headed majors. I’m watching how both sizes move around the nest and respond to food.</p>
+        </div>
+        <img loading="lazy" src="<?= base_url('images/solenopsis.png') ?>" alt="My Solenopsis geminata colonies and their setup">
+    </article>
+    <article>
+        <span class="species-index">02</span>
+        <div>
+            <h2><i>Odontomachus infandus</i></h2>
+            <p>I found this trap-jaw queen on a towel on November 12. Seeing her powerful jaws and careful movements made me want to learn more about ants and start keeping them.</p>
+        </div>
+        <img loading="lazy" src="<?= base_url('images/odontomachus.png') ?>" alt="My Odontomachus infandus ant">
+    </article>
+    <article>
+        <span class="species-index">03</span>
+        <div>
+            <h2><i>Carebara diversa</i></h2>
+            <p>I got this colony from a seller in the Philippines. Carebara diversa is known for its range of worker sizes, from tiny minors to much larger majors. I’m keeping an eye on its growth and making sure the setup stays secure.</p>
+        </div>
+        <img loading="lazy" src="<?= base_url('images/careb.PNG') ?>" alt="My Carebara diversa colony">
+    </article>
+    <article>
+        <span class="species-index">04</span>
+        <div>
+            <h2><i>Pheidole noda</i></h2>
+            <p>This is my newest colony, pictured in its founding tube. Pheidole noda has small minor workers and larger, broad-headed majors. I’m adding notes as I watch this colony develop.</p>
+        </div>
+        <img loading="lazy" src="<?= base_url('images/pheidolenoda.JPG') ?>" alt="My Pheidole noda colony in its founding tube">
+    </article>
 </div>
-<section class="section"><div class="section-heading"><div><p class="eyebrow">Colony founding</p><h2>Claustral or semi-claustral?</h2></div></div><div class="guide-grid"><article><span>CLAUSTRAL</span><h2>Founding on reserves</h2><p>A claustral queen seals herself in a founding chamber and raises her first brood using energy stored in her body. She normally does not leave to forage during this period. When the first workers emerge, they take over foraging and brood care. Keep founding queens quiet and follow species-specific feeding advice.</p></article><article><span>SEMI-CLAUSTRAL</span><h2>Founding with foraging</h2><p>A semi-claustral queen leaves her chamber to forage while raising her first brood. Food supplements her reserves, so she needs safe access to a small foraging area. The exact food and schedule depend on species; avoid disturbing the chamber unnecessarily.</p></article></div></section>
-<section class="section journal-section"><div class="section-heading"><div><p class="eyebrow">Worker shapes</p><h2>Monomorphic and polymorphic</h2></div></div><div class="guide-grid"><article><span>MONOMORPHIC</span><h2>Workers are similar in size</h2><p>A monomorphic colony has workers with little obvious size difference. Workers may still take on different jobs as they age or as colony needs change; similar size does not mean every ant does the same task.</p></article><article><span>POLYMORPHIC</span><h2>A range of worker sizes</h2><p>Polymorphic colonies have workers that differ noticeably in size, sometimes forming minor and major castes. Size can influence what workers are suited to do, but it does not rigidly assign every role. Carebara diversa is a striking example.</p></article></div></section>
+
+<section class="note-panel">
+    <p class="eyebrow">Still learning</p>
+    <h2>Every colony teaches me something new.</h2>
+    <p>I use this journal to keep the moments I notice and the questions I’m still working out. For general care notes, visit my <a href="<?= site_url('antkeeping') ?>">beginner’s field guide</a>.</p>
+</section>
+
 <?= $this->endSection() ?>

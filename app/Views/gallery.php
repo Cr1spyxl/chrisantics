@@ -1,5 +1,5 @@
 <?= $this->extend('layout') ?><?= $this->section('content') ?>
-<section class="page-head"><p class="eyebrow">My ant photos</p><h1>Life in the colony.</h1><p class="lead">Queens, workers, eggs, and everyday moments from the nest.</p></section>
+<section class="page-head"><p class="eyebrow">From my camera roll</p><h1>Colony moments.</h1><p class="lead">A few things I’ve caught while checking in on my ants. I’ll add more as the colonies grow.</p></section>
 <div class="photo-grid gallery-grid">
     <?php foreach ($photos as $photo): ?>
         <figure>

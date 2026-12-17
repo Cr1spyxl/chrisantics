@@ -5,6 +5,7 @@ namespace App\Controllers;
 class Home extends BaseController
 {
     private array $photos = [
+        ['file' => 'pheidolenoda.JPG', 'title' => 'Pheidole noda colony'],
         ['file' => 'careb.PNG', 'title' => 'Carebara diversa colony'],
         ['file' => 'carabe.png', 'title' => 'Carebara workers around the nest'],
         ['file' => 'carebcol.png', 'title' => 'Carebara up close'],
@@ -23,6 +24,7 @@ class Home extends BaseController
     }
 
     public function guide(): string { return view('guide'); }
+    public function queen(): string { return view('queen'); }
     public function species(): string { return view('species'); }
 
     public function gallery(): string

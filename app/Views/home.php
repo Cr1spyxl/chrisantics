@@ -22,6 +22,12 @@
     <p>Follow a trail, watch the workers, and discover how each colony lives.</p>
 </section>
 
+<a class="queen-spotlight" href="<?= site_url('queen-spotting') ?>">
+    <span class="queen-spotlight-art" aria-hidden="true">01</span>
+    <span class="queen-spotlight-copy"><span class="eyebrow">New keeper? Start here</span><strong>How to spot an ant queen</strong><span class="queen-spotlight-description">Learn the key clues: body shape, wings, and what to check after a mating flight.</span></span>
+    <span class="queen-spotlight-arrow" aria-hidden="true">&#8599;</span>
+</a>
+
 <section class="section keeper-story" id="story">
     <div class="story-copy">
         <p class="eyebrow">How the hobby began</p>

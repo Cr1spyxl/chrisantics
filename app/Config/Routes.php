@@ -6,6 +6,7 @@ use CodeIgniter\Router\RouteCollection;
 $routes->get('/', 'Home::index');
 $routes->get('health', 'Health::index');
 $routes->get('antkeeping', 'Home::guide');
+$routes->get('queen-spotting', 'Home::queen');
 $routes->get('species', 'Home::species');
 $routes->get('gallery', 'Home::gallery');
 $routes->get('robots.txt', 'Home::robots');
